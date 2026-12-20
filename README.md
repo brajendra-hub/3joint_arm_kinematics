@@ -1,4 +1,4 @@
-# Kinematics of a 3-Joint Planar Robotic Arm
+# Forward Kinematics of a 3-Joint Planar Robotic Arm
 
 ## Overview
 This repository implements the forward kinematics and multi-pose visualization of a **3-joint planar open-chain arm**. Given a set of joint angles $(\theta_1, \theta_2, \theta_3)$ and link lengths $(L_1, L_2, L_3)$, the script computes the Cartesian coordinates $(x, y)$ and end-effector orientation $\phi$ in the 2D plane and plots the manipulator across three distinct configurations.
